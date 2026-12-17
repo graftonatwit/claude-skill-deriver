@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+*.bak
+queue.json
+state.json
+curator-lock.json
+rejected.json
+pending/
